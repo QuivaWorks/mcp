@@ -3274,5 +3274,40 @@
         "is_public": false,
         "resource": "microstrate.accounts.delete.payment.subscription-schedule",
         "resource_type": "service"
+    },
+    {
+        "path": "/accounts/public-file",
+        "method": "POST",
+        "is_public": false,
+        "resource": "microstrate.accounts.post.public-file",
+        "resource_type": "service"
+    },
+    {
+        "path": "/accounts/public-file",
+        "method": "DELETE",
+        "is_public": false,
+        "resource": "microstrate.accounts.delete.public-file",
+        "resource_type": "service"
+    },
+    {
+        "path": "/accounts/public-files",
+        "method": "GET",
+        "is_public": false,
+        "resource": "microstrate.accounts.get.public-files",
+        "resource_type": "service"
+    },
+    {
+        "path": "/public/*",
+        "method": "GET",
+        "is_public": true,
+        "resource": "public-files",
+        "resource_type": "public-file"
+    },
+    {
+        "path": "/public/*",
+        "method": "HEAD",
+        "is_public": true,
+        "resource": "public-files",
+        "resource_type": "public-file"
     }
 ]
