@@ -11,7 +11,7 @@ Six files that the documentation in this repo argues with.
 | `quiva-documents.json` | file-generator-service |
 | `quiva-workspace.json` | workspaces-service |
 | `quiva-agents.json` | hub-service / agents |
-| `quiva-endpoints.json` | the API gateway route registry — 468 entries |
+| `quiva-endpoints.json` | the API gateway route registry — 473 entries |
 
 The first five are **Quiva agent-tool definitions**, not bare OpenAPI documents.
 Each is shaped `{ name, schema }` where `schema` is an OpenAPI 3.1 document, which
